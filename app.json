@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "DeepLinkWithFirebaseDynamicLinkApp",
+    "slug": "DeepLinkWithFirebaseDynamicLinkApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mubarakbacancy.DeepLinkWithFirebaseDynamicLinkApp",
+      "associatedDomains": ["applinks:mubarakbacancy.github.io"]
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.mubarakbacancy.DeepLinkWithFirebaseDynamicLinkApp",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "category": ["BROWSABLE", "DEFAULT"],
+          "data": [
+            { "scheme": "myapp" },
+            { "scheme": "https", "host": "mubarakbacancy.github.io" }
+          ]
+        }
+      ],
+      "sha256_cert_fingerprints": [
+        "DB:8F:67:77:1A:20:A8:55:C2:62:2C:72:DA:3B:00:36:89:3B:E9:3E:D6:F7:26:B9:9B:D1:7E:F4:EF:8B:0D:A6"
+      ]
+    },
+    "scheme": "myapp",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

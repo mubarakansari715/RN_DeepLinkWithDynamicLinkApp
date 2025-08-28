@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "902798643654",
+    "project_id": "react-to-android",
+    "storage_bucket": "react-to-android.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:902798643654:android:b2d99b11b1f78d29af62c7",
+        "android_client_info": {
+          "package_name": "com.mubarakbacancy.DeepLinkWithFirebaseDynamicLinkApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSfpu9wCHAanSYhv1nAXdtdgvEfqO_g3k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
