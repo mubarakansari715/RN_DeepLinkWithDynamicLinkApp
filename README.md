@@ -269,6 +269,35 @@ If you need deferred deep linking and attribution, consider Branch or an MMP lat
 
 ---
 
+## Alternatives to Firebase Dynamic Links
+
+- **Branch.io (recommended)**
+
+  - Full deep and deferred deep linking, robust iOS support, attribution.
+  - React Native SDK: `react-native-branch`.
+
+- **AppsFlyer OneLink**
+
+  - Deep/deferred linking plus attribution/analytics.
+  - React Native SDK: `react-native-appsflyer`.
+
+- **Adjust (Deeplinks/Universal Links)**
+
+  - Deep/deferred linking with strong attribution capabilities.
+  - React Native SDK: `react-native-adjust`.
+
+- **Kochava / Singular**
+
+  - Similar MMP offerings with deep/deferred linking and attribution.
+  - React Native SDKs available.
+
+- **DIY (no third‑party)**
+  - Use Android App Links + iOS Universal Links with your own redirect service.
+  - Android can use Play Install Referrer for limited deferred params; iOS has no official equivalent.
+  - Pair with a short-link service (Bitly/Rebrandly) or self-hosted (YOURLS/Shlink).
+
+---
+
 ## References
 
 - Android App Links: `https://developer.android.com/training/app-links`
